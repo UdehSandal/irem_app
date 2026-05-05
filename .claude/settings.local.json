@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Get-ChildItem *)",
+      "PowerShell($path = \"$env:LOCALAPPDATA\\\\claude-cli-nodejs\"; [System.IO.Directory]::Exists\\($path\\); [System.IO.Directory]::GetFiles\\($path\\) | Select-Object -First 10; [System.IO.Directory]::GetDirectories\\($path\\))",
+      "PowerShell(Get-Command *)",
+      "PowerShell(winget install *)",
+      "PowerShell(npm *)",
+      "PowerShell(npm install *)",
+      "PowerShell(Start-Process \"http://localhost:5173\")",
+      "PowerShell(npm run *)",
+      "PowerShell(Start-Process \"http://localhost:5174\")",
+      "PowerShell($env:PATH = [System.Environment]::GetEnvironmentVariable\\(\"PATH\",\"Machine\"\\)+\";\"+[System.Environment]::GetEnvironmentVariable\\(\"PATH\",\"User\"\\); Set-Location \"C:\\\\Users\\\\sanda\\\\OneDrive\\\\Masaüstü\\\\İrem\\\\kucuk-prens\"; Start-Process \"http://localhost:5173\"; Write-Host \"Açılıyor...\")",
+      "PowerShell(head *)",
+      "PowerShell(Get-ChildItem -Path \"C:\\\\Users\\\\sanda\\\\OneDrive\\\\Masaüstü\\\\İrem - Kopya\" -Recurse -File | Where-Object { $_.Extension -match '\\\\.\\(png|jpg|jpeg|gif|svg|webp|ico|bmp\\)$' } | Select-Object FullName, Length | Sort-Object FullName)",
+      "PowerShell(Head 50 *)",
+      "PowerShell(Get-ChildItem -Path \"C:\\\\Users\\\\sanda\\\\OneDrive\\\\Masaüstü\\\\İrem - Kopya\\\\assets\" -Recurse -File | ForEach-Object { $_.FullName })",
+      "PowerShell(Get-ChildItem -Path \"C:\\\\Users\\\\sanda\\\\OneDrive\\\\Masaüstü\\\\İrem - Kopya\\\\kucuk-prens\\\\public\" -Recurse -File | ForEach-Object { $_.FullName })",
+      "PowerShell(Get-ChildItem -Path \"C:\\\\Users\\\\sanda\\\\OneDrive\\\\Masaüstü\\\\İrem - Kopya\\\\kucuk-prens\\\\public\\\\assets\" -Recurse | ForEach-Object { $_.FullName })",
+      "PowerShell(Get-ChildItem -Path \"C:\\\\Users\\\\sanda\\\\OneDrive\\\\Masaüstü\\\\İrem - Kopya\\\\kucuk-prens\\\\src\\\\assets\" -Recurse | ForEach-Object { $_.FullName })",
+      "PowerShell(Get-ChildItem -Path \"C:\\\\Users\\\\sanda\\\\OneDrive\\\\Masaüstü\\\\İrem - Kopya\\\\kucuk-prens\\\\src\\\\components\" -Recurse -File | ForEach-Object { $_.FullName })",
+      "PowerShell(python --version)",
+      "PowerShell(py *)",
+      "PowerShell(npm list *)",
+      "PowerShell(cmd /c \"dir /s /b \"\"C:\\\\Users\\\\sanda\\\\OneDrive\\\\Masaüstü\\\\İrem - Kopya\\\\assets\"\"\")",
+      "PowerShell(Copy-Item *)",
+      "PowerShell(Add-Type -AssemblyName System.Drawing; $img = [System.Drawing.Image]::FromFile\\(\"C:\\\\Users\\\\sanda\\\\OneDrive\\\\Masaüstü\\\\İrem - Kopya\\\\kucuk-prens\\\\public\\\\assets\\\\objects\\\\tree_rope.png\"\\); \"$\\($img.Width\\) x $\\($img.Height\\)\"; $img.Dispose\\(\\))"
+    ]
+  }
+}
